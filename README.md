@@ -8,7 +8,7 @@ It includes short notes, examples, and solutions for practice.
 - isNaN vs NaN datatype
 - Array duplicate removal logic
 - Tricky console.log outputs
-- Event loop & hoisting concepts
+- Event loop & hoisting concepts.
 
 ## ReactJS
 - Functional vs Class components
